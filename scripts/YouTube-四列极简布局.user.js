@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         YouTube 四列极简布局（每行4个视频）
 // @namespace    local.codex.youtube.grid4
-// @version      0.1.0
+// @version      0.1.1
 // @description  将 YouTube 视频网格布局固定为每行 4 个视频（极简版）
 // @author       Codex
 // @match        https://www.youtube.com/*
 // @run-at       document-start
 // @grant        none
+// @downloadURL  https://raw.githubusercontent.com/indincys/tampermonkey-scripts-library/main/scripts/YouTube-%E5%9B%9B%E5%88%97%E6%9E%81%E7%AE%80%E5%B8%83%E5%B1%80.user.js
+// @updateURL    https://raw.githubusercontent.com/indincys/tampermonkey-scripts-library/main/scripts/YouTube-%E5%9B%9B%E5%88%97%E6%9E%81%E7%AE%80%E5%B8%83%E5%B1%80.user.js
 // ==/UserScript==
 
 (function () {
