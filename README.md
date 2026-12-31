@@ -6,7 +6,7 @@
 
 - **零第三方自动更新**：全部脚本的 `@updateURL` / `@downloadURL` 统一指向本仓库 `main` 分支原始文件（`raw.githubusercontent.com/indincys/tampermonkey-scripts-library/main/scripts/...`），彻底断开 GreasyFork 自动更新链路。
 - **零外部 CDN 脚本执行**：
-  - `twitter-kaizen.user.js` 已将 FontAwesome 图标替换为内联 SVG，移除 1.5MB `cdnjs` 外部 `@require`。
+  - `x-zen.user.js` 为面向新版 X 的完全自建脚本，零外部依赖、零内联 HTML 拼接、零轮询（取代原 `twitter-kaizen.user.js`）。
   - `v2ex-next.user.js` 所需的 `jquery@3.7.1`、`vue@3.5.21`、`dayjs@1.11.18` 已固定副本至 `vendor/` 并附带 `#sha256=` SRI 完整性校验。
 - **去除高危逻辑与多余权限**：
   - `v2ex-next.user.js`：移除无条件远程拉取并 `eval()` 执行 GreasyFork 挂件（`448472`）的逻辑，移除 `@grant GM_xmlhttpRequest`，移除向第三方中转 `car-back.ttentau.top` 转发钉钉 Webhook 的代码。
@@ -29,18 +29,20 @@
 | `scripts/csdn-focus.user.js` | CSDN Focus | 启用 | CSDN / jb51 / 简书 | `2.5.0.1` |
 | `scripts/YouTube-四列极简布局.user.js` | YouTube 四列极简布局 | 启用 | `youtube.com` | `0.1.1` |
 | `scripts/open-url-right-now.user.js` | Open the F**king URL Right Now | 启用 | 95 个外链跳转中转页 | `2.2.2.1` |
-| `scripts/twitter-kaizen.user.js` | Twitter kaizen | 启用 | `x.com` | `2.6.6.1` |
+| `scripts/x-zen.user.js` | X Zen — 极简清爽增强 | 启用 | `x.com` / `twitter.com` | `1.0.0` |
 | `scripts/nodeseek-auto-nested-replies.user.js` | NodeSeek Enhanced Replies and Inbox | 停用 | `nodeseek.com` | `2.0.1` |
 | `scripts/idcflare-auto-expand-nested.user.js` | IDC Flare Auto Expand Nested Replies | 停用 | `idcflare.com` | `1.0.1` |
 | `scripts/linuxdo-auto-expand-nested.user.js` | LINUX DO Auto Expand Nested Replies | 启用 | `linux.do` | `6.2.1` |
 | `scripts/lite-video-controls.user.js` | 轻量视频控制（精简版） | 启用 | 全站（默认排除抖音） | `1.0.3` |
 
-已退役脚本归档于 `archive/视频快捷键精简版-Enter-ShiftEnter-ZXC.user.js`（已被 `lite-video-controls.user.js` 取代）。
+已退役脚本归档于 `archive/`：
+- `archive/视频快捷键精简版-Enter-ShiftEnter-ZXC.user.js`（已被 `lite-video-controls.user.js` 取代）
+- `archive/twitter-kaizen.user.js`（已被自建脚本 `x-zen.user.js` 取代）
 
 ## 校验
 
 ```bash
-node tests/security-audit.test.js
+node tests/security-audit.test.js && node tests/x-zen.test.js
 ```
 
 ## Versioning
