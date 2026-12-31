@@ -99,6 +99,18 @@ for (const file of scriptFiles) {
     /greasyfork\.org\/scripts\/400250\.json/i,
     `${file}: remote GreasyFork version check is forbidden`
   );
+
+  // 6. Never expose personal handle in author/namespace/body
+  for (const key of ["author", "namespace"]) {
+    for (const val of meta[key] || []) {
+      assert.doesNotMatch(
+        val,
+        /indincys/i,
+        `${file}: personal handle forbidden in @${key}: ${val}`
+      );
+    }
+  }
+  assert.doesNotMatch(body, /indincys/i, `${file}: personal handle forbidden in script body`);
 }
 
 console.log(`security-audit passed for all ${scriptFiles.length} self-hosted userscripts`);

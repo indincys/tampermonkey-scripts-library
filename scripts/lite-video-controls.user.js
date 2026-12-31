@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         轻量视频控制（精简版）
 // @namespace    local.lite-video-controls
-// @version      1.0.3
+// @version      1.0.4
+// @author       kestrel-lab
 // @description  视频默认 1 倍速，支持调速、全屏和网页全屏，可按网站或网址启停。
 // @license      MIT
 // @match        *://*/*

@@ -1,12 +1,10 @@
 // ==UserScript==
 // @name         V2EX Next V2Next
 // @namespace    http://tampermonkey.net/
-// @version      10.31.1
+// @version      10.31.2
 // @author       zyronon
 // @description  V2Next - 一个好用的V2EX脚本！手机 App 已发布
 // @license      GPL License
-// @homepage     https://github.com/zyronon/V2Next
-// @homepageURL  https://github.com/zyronon/V2Next
 // @match        https://v2ex.com/
 // @match        https://v2ex.com/?tab=*
 // @match        https://v2ex.com/t/*

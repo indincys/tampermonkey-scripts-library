@@ -3,9 +3,9 @@
 // @name:zh-CN          X Zen — 极简清爽增强
 // @description         Clean, fast, resilient enhancement for modern X (x.com): distraction-free sidebar, borderless wide timeline, compact tweet headers, Snowflake absolute timestamps, non-destructive native video controls, and one-click quote tweets.
 // @description:zh-CN   面向新版 X（x.com）的自建极简清爽增强脚本：净化右侧栏与 Grok、无边框宽屏时间线、精简推文头部、精确绝对时间、无损原生视频控制与一键查看引用推文。
-// @version             1.0.0
-// @author              indincys
-// @namespace           https://github.com/indincys/tampermonkey-scripts-library
+// @version             1.0.1
+// @author              kestrel-lab
+// @namespace           https://kestrel-lab.userscripts
 // @match               https://x.com/*
 // @match               https://twitter.com/*
 // @license             MIT

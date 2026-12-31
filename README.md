@@ -20,20 +20,20 @@
 
 | 脚本文件 | 名称 | 状态 | 作用域名 | 版本 |
 |---|---|---|---|---|
-| `scripts/v2ex-next.user.js` | V2EX Next V2Next | 启用 | `v2ex.com` | `10.31.1` |
+| `scripts/v2ex-next.user.js` | V2EX Next V2Next | 启用 | `v2ex.com` | `10.31.2` |
 | `scripts/forum-grandmaster-discuz.user.js` | Forum Grandmaster for Discuz! | 启用 | Discuz 论坛 | `0.3.71.1` |
 | `scripts/wikipedia-zh-cn-redirect.user.js` | 维基百科移动域名自动跳转&大陆简体 | 启用 | `zh(.m).wikipedia.org` | `0.07` |
 | `scripts/zhihu-enhancement.user.js` | Zhihu enhancement | 启用 | `zhihu.com` / `zhuanlan.zhihu.com` | `2.3.32.1` |
 | `scripts/unlock-copy-scys-xiaobot.user.js` | 解除文本复制粘贴（生财有术、小报童） | 启用 | `scys.com` / `xiaobot.net` | `0.3.1` |
 | `scripts/feishu-unlock-copy.user.js` | 让你的飞书更好用(优化版) | 启用 | `*.feishu.cn` / `*.larkoffice.com` | `0.5.1` |
 | `scripts/csdn-focus.user.js` | CSDN Focus | 启用 | CSDN / jb51 / 简书 | `2.5.0.1` |
-| `scripts/YouTube-四列极简布局.user.js` | YouTube 四列极简布局 | 启用 | `youtube.com` | `0.1.1` |
+| `scripts/YouTube-四列极简布局.user.js` | YouTube 四列极简布局 | 启用 | `youtube.com` | `0.1.2` |
 | `scripts/open-url-right-now.user.js` | Open the F**king URL Right Now | 启用 | 95 个外链跳转中转页 | `2.2.2.1` |
-| `scripts/x-zen.user.js` | X Zen — 极简清爽增强 | 启用 | `x.com` / `twitter.com` | `1.0.0` |
-| `scripts/nodeseek-auto-nested-replies.user.js` | NodeSeek Enhanced Replies and Inbox | 停用 | `nodeseek.com` | `2.0.1` |
-| `scripts/idcflare-auto-expand-nested.user.js` | IDC Flare Auto Expand Nested Replies | 停用 | `idcflare.com` | `1.0.1` |
-| `scripts/linuxdo-auto-expand-nested.user.js` | LINUX DO Auto Expand Nested Replies | 启用 | `linux.do` | `6.2.1` |
-| `scripts/lite-video-controls.user.js` | 轻量视频控制（精简版） | 启用 | 全站（默认排除抖音） | `1.0.3` |
+| `scripts/x-zen.user.js` | X Zen — 极简清爽增强 | 启用 | `x.com` / `twitter.com` | `1.0.1` |
+| `scripts/nodeseek-auto-nested-replies.user.js` | NodeSeek Enhanced Replies and Inbox | 停用 | `nodeseek.com` | `2.0.2` |
+| `scripts/idcflare-auto-expand-nested.user.js` | IDC Flare Auto Expand Nested Replies | 停用 | `idcflare.com` | `1.0.2` |
+| `scripts/linuxdo-auto-expand-nested.user.js` | LINUX DO Auto Expand Nested Replies | 启用 | `linux.do` | `6.2.2` |
+| `scripts/lite-video-controls.user.js` | 轻量视频控制（精简版） | 启用 | 全站（默认排除抖音） | `1.0.4` |
 
 已退役脚本归档于 `archive/`：
 - `archive/视频快捷键精简版-Enter-ShiftEnter-ZXC.user.js`（已被 `lite-video-controls.user.js` 取代）

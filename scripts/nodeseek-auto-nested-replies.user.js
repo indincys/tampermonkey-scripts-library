@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         NodeSeek Enhanced Replies and Inbox
 // @name:zh-CN   NodeSeek 楼中楼与消息箱增强
-// @namespace    https://github.com/indincys/tampermonkey-scripts-library
-// @version      2.0.1
+// @namespace    https://kestrel-lab.userscripts
+// @version      2.0.2
 // @description  List topic previews, compact nested replies, folded signatures, inline replies and image previews, with the existing inbox and check-in features.
 // @description:zh-CN 列表直接预览、简洁楼中楼、右侧折叠签名、窗内回复与大图，保留消息箱、用户信息和签到功能。
-// @author       indincys / Codex
+// @author       kestrel-lab
 // @match        https://www.nodeseek.com/*
 // @match        https://nodeseek.com/*
 // @run-at       document-idle

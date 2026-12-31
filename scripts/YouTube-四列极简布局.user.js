@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         YouTube 四列极简布局（每行4个视频）
 // @namespace    local.codex.youtube.grid4
-// @version      0.1.1
+// @version      0.1.2
 // @description  将 YouTube 视频网格布局固定为每行 4 个视频（极简版）
-// @author       Codex
+// @author       kestrel-lab
 // @match        https://www.youtube.com/*
 // @run-at       document-start
 // @grant        none

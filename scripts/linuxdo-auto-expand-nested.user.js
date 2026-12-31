@@ -2,10 +2,10 @@
 // @name         LINUX DO Auto Expand Nested Replies
 // @name:zh-CN   LINUX DO 自动展开楼中楼
 // @namespace    https://linux.do/
-// @version      6.2.1
+// @version      6.2.2
 // @description  A stable, deduplicated nested topic reader, independent of the native virtual post stream.
 // @description:zh-CN 列表直接预览、网站默认主题、父子分组、窗内回复，不改变背景页面。
-// @author       Codex
+// @author       kestrel-lab
 // @match        https://linux.do/*
 // @run-at       document-end
 // @grant        none
