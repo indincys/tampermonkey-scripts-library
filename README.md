@@ -32,7 +32,7 @@
 | `scripts/x-zen.user.js` | X Zen — 极简清爽增强 | 启用 | `x.com` / `twitter.com` | `1.0.1` |
 | `scripts/nodeseek-auto-nested-replies.user.js` | NodeSeek Enhanced Replies and Inbox | 停用 | `nodeseek.com` | `2.0.2` |
 | `scripts/idcflare-auto-expand-nested.user.js` | IDC Flare Auto Expand Nested Replies | 停用 | `idcflare.com` | `1.0.2` |
-| `scripts/linuxdo-auto-expand-nested.user.js` | LINUX DO Auto Expand Nested Replies | 启用 | `linux.do` | `6.2.2` |
+| `scripts/linuxdo-auto-expand-nested.user.js` | LINUX DO Auto Expand Nested Replies | 启用 | `linux.do` | `6.3.0` |
 | `scripts/lite-video-controls.user.js` | 轻量视频控制（精简版） | 启用 | 全站（默认排除抖音） | `1.0.4` |
 
 已退役脚本归档于 `archive/`：
@@ -42,7 +42,7 @@
 ## 校验
 
 ```bash
-node tests/security-audit.test.js && node tests/x-zen.test.js
+node tests/security-audit.test.js && node tests/x-zen.test.js && node tests/linuxdo-nested-reader.test.js
 ```
 
 ## Versioning
